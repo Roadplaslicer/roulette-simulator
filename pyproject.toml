@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roulette-simulator"
+version = "1.0.0"
+description = "Roulette Simulator in Python: Monte-Carlo für Einsätze, Systeme und Bankroll"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["roulette", "simulator", "monte-carlo", "python", "statistik"]
+
+[project.optional-dependencies]
+grafik = ["matplotlib>=3.5"]
+test = ["pytest>=7"]
+
+[project.scripts]
+roulettesim = "roulettesim.cli:main"
+
+[tool.setuptools]
+packages = ["roulettesim"]
